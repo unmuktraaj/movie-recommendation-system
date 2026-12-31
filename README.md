@@ -3,7 +3,7 @@
 A **Content-Based Movie Recommendation System** built using Python, Scikit-learn, and Cosine Similarity on the TMDB 5000 dataset. Select a movie you like, and the app recommends 5 similar movies.
 
 ## Live Demo
-**[Click here to open the live app](https://movie-recommendation-system-al5w.onrender.com)**
+** [Click here to open the live app](https://movie-recommendation-system-al5w.onrender.com)**
 
 > *Note: Since the app is hosted on Render's free tier, it may take 50–60 seconds to wake up if it has been inactive for a while.*
 
