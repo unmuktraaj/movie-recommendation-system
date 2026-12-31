@@ -7,7 +7,7 @@ import streamlit as st
 st.set_page_config(page_title="Movie Recommendation System", layout="centered")
 
 SIMILARITY_FILE = "similarity.pkl"
-FILE_ID = "1VxeY06T8OMgxgROjGo8muf-fxuczvc7j"
+FILE_ID = "1VxeY06T8OMGxgROjGo8muf-fxuczvczj"
 
 
 @st.cache_resource
