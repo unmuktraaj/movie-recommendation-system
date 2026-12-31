@@ -11,8 +11,9 @@ FILE_ID = "1VxeY06T8OMGxgROjGo8muf-fxuczvczj"
 
 @st.cache_resource
 def load_data():
-    movies_dict = pickle.load(open("movies_dict.pkl", "rb"))
-    movies = pd.DataFrame(movies_dict)
+   movies = pickle.load(open("movies.pkl", "rb"))
+   if not isinstance(movies, pd.DataFrame):
+       movies = pd.DataFrame(movies)
 
     if not os.path.exists(SIMILARITY_FILE):
         with st.spinner("Downloading similarity model (only once)..."):
